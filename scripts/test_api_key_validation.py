@@ -33,13 +33,13 @@ def test_api_key_validation():
         ("your-test-key", False, "占位符 - your- 前缀"),
         ("some_key_here", False, "占位符 - _here 后缀"),
         ("some-key-here", False, "占位符 - -here 后缀"),
-        ("sk-REDACTED", True, "有效的 API Key"),
-        ("sk-REDACTED", True, "有效的 API Key"),
-        ("AIzaSyREDACTED", True, "有效的 Google API Key"),
-        ("bce-v3/REDACTED/REDACTED", True, "有效的千帆 API Key"),
-        ("sk-or-v1-REDACTED", True, "有效的 OpenRouter API Key"),
-        ('"sk-REDACTED"', True, "带引号的有效 API Key"),
-        ("'sk-REDACTED'", True, "带单引号的有效 API Key"),
+        ("test-openai-key-placeholder", True, "有效的 API Key"),
+        ("test-provider-key-placeholder", True, "有效的 API Key"),
+        ("test-google-key-placeholder", True, "有效的 Google API Key"),
+        ("test-qianfan-key-placeholder", True, "有效的千帆 API Key"),
+        ("test-openrouter-key-placeholder", True, "有效的 OpenRouter API Key"),
+        ('"test-openai-key-placeholder"', True, "带引号的有效 API Key"),
+        ("'test-openai-key-placeholder'", True, "带单引号的有效 API Key"),
     ]
     
     print("\n" + "=" * 80)
@@ -73,4 +73,3 @@ def test_api_key_validation():
 if __name__ == "__main__":
     success = test_api_key_validation()
     sys.exit(0 if success else 1)
-
